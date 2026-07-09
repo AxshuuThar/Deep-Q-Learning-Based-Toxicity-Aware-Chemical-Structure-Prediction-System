@@ -1,6 +1,6 @@
 # Chemical Structure Generation and Toxicity Prediction System
 
-![Status](https://img.shields.io/badge/Status-Active-brightgreen)
+![Status](https://img.shields.io/badge/Status-Completed-blue)
 ![Python](https://img.shields.io/badge/Python-3.8+-blue)
 ![PyTorch](https://img.shields.io/badge/PyTorch-Deep_Learning-EE4C2C)
 ![Flask](https://img.shields.io/badge/Flask-Web_Interface-black)
@@ -16,7 +16,7 @@ This repository contains the source code, training pipelines, and interactive we
 
 - **Agnel Miriam**
 - **Aishwarya Tharthiose**
-- **Ebin Shaji S.**
+- **Ebin Shaji.S**
 
 ---
 
